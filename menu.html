@@ -1,0 +1,948 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu</title>
+    <link rel="icon" href="./img1.webp">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        * {
+            margin: 0px;
+            padding: 0px;
+        }
+
+
+
+        a {
+            text-decoration: none;
+            margin: 20px;
+            color: black;
+
+        }
+
+        .head1 {
+            width: 300px;
+            height: 50px;
+            padding: 20px;
+
+        }
+
+        .head2 {
+            width: 300px;
+            height: 50px;
+            padding: 20px;
+            text-align: end;
+
+        }
+
+        .head {
+            display: flex;
+            justify-content: space-between;
+            /* position: fixed; */
+
+
+
+
+        }
+
+        .order h4,
+        button {
+            display: inline;
+            color: white;
+
+        }
+
+        .order button {
+            background-color: red;
+            padding: 10px 20px;
+            border-radius: 20px;
+        }
+
+        .order {
+            background-color: black;
+            padding: 20px;
+
+
+
+            width: 100%;
+
+        }
+
+        #epic {
+            width: 700px;
+            height: 580px;
+
+        }
+
+        #strip {
+
+            margin-left: 190px;
+            position: fixed;
+
+
+
+
+        }
+
+        .parent1 .exam1 {
+            height: 600px;
+            width: 400px;
+            margin-left: 190px;
+            margin-top: 60px;
+
+        }
+
+        .parent1 .exam1 h3 {
+            padding-top: 20px;
+        }
+
+        .parent1 .exam1 {
+            float: left;
+            position: fixed;
+
+
+
+        }
+
+        #parent2 {
+            position: relative;
+            left: 270px;
+        }
+
+        #main {
+            margin-top: 60px;
+        }
+
+        /* #epic p  */
+
+        p {
+            margin-left: 30px;
+            padding: 5px 0px;
+        }
+
+        #goldedit {
+            display: flex;
+            margin: 10px 0px 0px 170px;
+
+        }
+
+        #goldedit p {
+
+            margin-left: 20px;
+            padding: 5px 0px;
+
+        }
+
+        #edit1 {
+            width: 300px;
+            height: 450px;
+            background-color: antiquewhite;
+            border-radius: 15px;
+            box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 6px -1px, rgba(0, 0, 0, 0.06) 0px 2px 4px -1px;
+            margin-left: 20px;
+
+        }
+
+        #edit2 {
+            width: 300px;
+            height: 450px;
+            background-color: antiquewhite;
+            border-radius: 15px;
+            box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 6px -1px, rgba(0, 0, 0, 0.06) 0px 2px 4px -1px;
+            margin-left: 20px;
+        }
+
+        #edit3 {
+            width: 300px;
+            height: 450px;
+            background-color: antiquewhite;
+            border-radius: 15px;
+            box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 6px -1px, rgba(0, 0, 0, 0.06) 0px 2px 4px -1px;
+            margin-left: 20px;
+
+        }
+
+        #boxmeals {
+            display: flex;
+            margin: 10px 0px 0px 170px;
+        }
+
+        #box1 {
+            width: 300px;
+            height: 450px;
+            background-color: antiquewhite;
+            border-radius: 15px;
+            box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 6px -1px, rgba(0, 0, 0, 0.06) 0px 2px 4px -1px;
+            margin-left: 20px;
+
+        }
+
+        #box2 {
+            width: 300px;
+            height: 450px;
+            background-color: antiquewhite;
+            border-radius: 15px;
+            box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 6px -1px, rgba(0, 0, 0, 0.06) 0px 2px 4px -1px;
+            margin-left: 20px;
+
+        }
+
+        #box3 {
+            width: 300px;
+            height: 450px;
+            background-color: antiquewhite;
+            border-radius: 15px;
+            box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 6px -1px, rgba(0, 0, 0, 0.06) 0px 2px 4px -1px;
+            margin-left: 20px;
+
+        }
+
+        #box4 {
+            width: 300px;
+            height: 450px;
+            background-color: antiquewhite;
+            border-radius: 15px;
+            box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 6px -1px, rgba(0, 0, 0, 0.06) 0px 2px 4px -1px;
+            margin-left: 20px;
+
+        }
+
+        #variety1 {
+            display: flex;
+            margin: 10px 0px 0px 170px;
+        }
+
+        #var1 {
+            width: 300px;
+            height: 450px;
+            background-color: antiquewhite;
+            border-radius: 15px;
+            box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 6px -1px, rgba(0, 0, 0, 0.06) 0px 2px 4px -1px;
+            margin-left: 20px;
+
+        }
+
+        #var2 {
+            width: 300px;
+            height: 450px;
+            background-color: antiquewhite;
+            border-radius: 15px;
+            box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 6px -1px, rgba(0, 0, 0, 0.06) 0px 2px 4px -1px;
+            margin-left: 20px;
+
+        }
+
+        #var3 {
+            width: 300px;
+            height: 450px;
+            background-color: antiquewhite;
+            border-radius: 15px;
+            box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 6px -1px, rgba(0, 0, 0, 0.06) 0px 2px 4px -1px;
+            margin-left: 20px;
+
+        }
+
+        #variety2 {
+            display: flex;
+            margin: 10px 0px 0px 170px;
+        }
+
+
+        #var4 {
+            width: 300px;
+            height: 450px;
+            background-color: antiquewhite;
+            border-radius: 15px;
+            box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 6px -1px, rgba(0, 0, 0, 0.06) 0px 2px 4px -1px;
+            margin-left: 20px;
+
+        }
+
+        #var5 {
+            width: 300px;
+            height: 450px;
+            background-color: antiquewhite;
+            border-radius: 15px;
+            box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 6px -1px, rgba(0, 0, 0, 0.06) 0px 2px 4px -1px;
+            margin-left: 20px;
+
+        }
+
+        #var6 {
+            width: 300px;
+            height: 450px;
+            background-color: antiquewhite;
+            border-radius: 15px;
+            box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 6px -1px, rgba(0, 0, 0, 0.06) 0px 2px 4px -1px;
+            margin-left: 20px;
+
+        }
+
+        #vegmenu1 {
+            display: flex;
+            margin: 10px 0px 0px 170px;
+        }
+
+        #vegmenu2 {
+            display: flex;
+            margin: 10px 0px 0px 170px;
+        }
+
+        #vegmenu3 {
+            display: flex;
+            margin: 10px 0px 0px 170px;
+        }
+
+
+        #veg1 {
+            width: 300px;
+            height: 450px;
+            background-color: antiquewhite;
+            border-radius: 15px;
+            box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 6px -1px, rgba(0, 0, 0, 0.06) 0px 2px 4px -1px;
+            margin-left: 20px;
+
+        }
+
+        #veg2 {
+            width: 300px;
+            height: 450px;
+            background-color: antiquewhite;
+            border-radius: 15px;
+            box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 6px -1px, rgba(0, 0, 0, 0.06) 0px 2px 4px -1px;
+            margin-left: 20px;
+
+        }
+
+        #veg3 {
+            width: 300px;
+            height: 450px;
+            background-color: antiquewhite;
+            border-radius: 15px;
+            box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 6px -1px, rgba(0, 0, 0, 0.06) 0px 2px 4px -1px;
+            margin-left: 20px;
+        }
+
+        #veg4 {
+            width: 300px;
+            height: 450px;
+            background-color: antiquewhite;
+            border-radius: 15px;
+            box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 6px -1px, rgba(0, 0, 0, 0.06) 0px 2px 4px -1px;
+            margin-left: 20px;
+
+        }
+
+        #veg5 {
+            width: 300px;
+            height: 450px;
+            background-color: antiquewhite;
+            border-radius: 15px;
+            box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 6px -1px, rgba(0, 0, 0, 0.06) 0px 2px 4px -1px;
+            margin-left: 20px;
+
+        }
+
+        #veg6 {
+            width: 300px;
+            height: 450px;
+            background-color: antiquewhite;
+            border-radius: 15px;
+            box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 6px -1px, rgba(0, 0, 0, 0.06) 0px 2px 4px -1px;
+            margin-left: 20px;
+        }
+
+        #veg7 {
+            width: 300px;
+            height: 450px;
+            background-color: antiquewhite;
+            border-radius: 15px;
+            box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 6px -1px, rgba(0, 0, 0, 0.06) 0px 2px 4px -1px;
+            margin-left: 20px;
+
+        }
+
+        #veg8 {
+            width: 300px;
+            height: 450px;
+            background-color: antiquewhite;
+            border-radius: 15px;
+            box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 6px -1px, rgba(0, 0, 0, 0.06) 0px 2px 4px -1px;
+            margin-left: 20px;
+
+        }
+
+        #veg9 {
+            width: 300px;
+            height: 450px;
+            background-color: antiquewhite;
+            border-radius: 15px;
+            box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 6px -1px, rgba(0, 0, 0, 0.06) 0px 2px 4px -1px;
+            margin-left: 20px;
+        }
+
+        #veg10 {
+            width: 300px;
+            height: 450px;
+            background-color: antiquewhite;
+            border-radius: 15px;
+            box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 6px -1px, rgba(0, 0, 0, 0.06) 0px 2px 4px -1px;
+            margin-left: 20px;
+
+        }
+
+        #veg11 {
+            width: 300px;
+            height: 450px;
+            background-color: antiquewhite;
+            border-radius: 15px;
+            box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 6px -1px, rgba(0, 0, 0, 0.06) 0px 2px 4px -1px;
+            margin-left: 20px;
+
+        }
+
+        #veg12 {
+            width: 300px;
+            height: 450px;
+            background-color: antiquewhite;
+            border-radius: 15px;
+            box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 6px -1px, rgba(0, 0, 0, 0.06) 0px 2px 4px -1px;
+            margin-left: 20px;
+        }
+
+        #foot2 a {
+            color: white;
+
+        }
+
+        #foot3 a {
+            color: white;
+        }
+
+        #foot4 a {
+            color: white;
+        }
+
+        #foot5 a {
+            color: white;
+        }
+
+        #foot {
+            display: flex;
+            /* justify-content: center; */
+            align-items: center;
+            justify-content: space-around;
+
+        }
+
+        #copy {
+            padding: 20px;
+            display: flex;
+            background-color: black;
+            color: grey;
+            justify-content: space-around;
+        }
+
+
+        
+    </style>
+</head>
+
+<body>
+
+
+
+    <div class="exam2" style="position: fixed; width: 100%; z-index: 2; top: 0;">
+
+        <div class="head" style="background-color: white;">
+
+            <div class="head1">
+
+                <a href="index.html"><img src="./kfcLogo.492728c6.svg" alt="kfg img " width="72px"
+                        height="23"></a>
+                <a href="./menu.html">Menu</a>
+                <a href="./deals.html">Deals</a>
+
+            </div>
+            <div class="head2">
+
+                <a href="#"> <img src="./Account_Icon.webp" alt="icon" height="18px" width="18px"></a>
+                <a href="#">Sign in</a></li>
+                <a href="#"><img src="" alt=""></a></li>
+
+
+            </div>
+
+
+
+        </div>
+
+        <div class="order">
+            <h4 style="margin-left: 450px;">LET'S ORDER FOR DELIVERY, PICK UP, OR DINE-IN</h4>
+            <button style="display: inline; margin-left: 20px;">Start Order</button>
+
+        </div>
+
+
+
+        <!-- <div style="margin-top: 20px;margin-left: 180px;">
+        <hr>
+    </div> -->
+    </div>
+
+ 
+
+    <div id="main">
+        <div id="strip">
+            <img src="./Strips.4f336307.svg" alt="strips img">
+        </div>
+
+        <div class="parent1">
+            <div class="exam1">
+                <h1>KFC Menu</h1>
+                <h3>EPIC BUCKET OF THE DAY</h3>
+                <h3>GOLD EDITION</h3>
+                <h3>BOX MEALS</h3>
+                <h3>VARIETY BUCKETS</h3>
+                <h3>VEG</h3>
+                <h3>CHICKEN BUCKETS</h3>
+                <h3>BURGERS</h3>
+                <h3>SNACKS</h3>
+                <h3>RICE BOWLZ</h3>
+                <h3>BEVERAGE & DESSERTS</h3>
+
+
+            </div>
+
+            <div id="parent2" style="margin-top: 170px;">
+
+                <div id="first">
+                    <input type="text"
+                        style="color: black;padding: 10px 50px 10px 20px;border-radius: 20px;margin-left: 180px;"
+                        placeholder="search our menu">
+                    <div id="epic"
+                        style="padding-bottom: 30px; background-color: antiquewhite; margin: 30px 190px; border-radius: 20px;">
+                        <h2 style="padding: 20px; margin-top: 20px;"><b>EPIC BUCKET OF THE DAY </b></h2>
+                        <img src="./ig1.jpg"
+                            style="margin-left: 20px;border-radius: 10px; height: 270px;width: 380px;"><br><br>
+                        <p><b>All in One Bucket</b></p>
+                        <p> Non veg</p>
+                        <p> 1 Leg, 1 Hot & Crispy, 2 Wings, 2 Strips, 1 Zinger Fillet,</p>
+                        <p> 3 Dips & Pepsi PET 475ml</p><br>
+                        <button
+                            style="background-color: red;padding: 10px 40px;border-radius: 20px;margin-left: 30px;margin-top: 20px;">Add
+                            to cart</button>
+
+                    </div>
+                </div>
+
+                <h2 style="margin-left: 190px;">GOLD EDITION</h2>
+                <div id="goldedit">
+                    <div id="edit1">
+                        <img src="ig2.jpg" style="width:250px ;height:220px ;margin: 10px 0px 0px 25px;">
+                        <p style="font-size: 18px;">Gold Edition – Chicken Zinger & Fries</p>
+                        <p>Non veg</p>
+                        <p>Enjoy New Cheesy Chicken Zinger & Reg Fries</p>
+                        <button
+                            style="background-color: red;padding: 10px 50px;border-radius: 20px;margin-left: 60px;margin-top: 20px;">Add
+                            to cart</button>
+                    </div>
+
+                    <div id="edit2">
+                        <img src="ig3.jpg" style="width:250px ;height:220px ;margin: 10px 0px 0px 25px;">
+                        <p style="font-size: 18px;">Gold Edition - Chicken Zinger</p>
+                        <p>Non veg</p>
+                        <p>Enjoy New Cheesy Chicken Zinger</p>
+                        <button
+                            style="background-color: red;padding: 10px 50px;border-radius: 20px;margin-left: 60px;margin-top: 60px;">Add
+                            to cart</button>
+                    </div>
+
+                    <div id="edit3">
+                        <img src="ig4.jpg" style="width:250px ;height:220px ;margin: 10px 0px 0px 25px;">
+                        <p style="font-size: 18px;">Gold Edition – Veg Zinger</p>
+                        <p>Veg</p>
+                        <p>Cheesy Veg Zinger</p>
+                        <button
+                            style="background-color: red;padding: 10px 50px;border-radius: 20px;margin-left: 60px;margin-top: 60px;">Add
+                            to cart</button>
+                    </div>
+
+                </div>
+
+                <h2 style="margin-left: 190px;">BOX MEALS</h2>
+                <div id="boxmeals">
+                    <div id="box1">
+                        <img src="ig5.webp" style="width:250px ;height:220px ;margin: 10px 0px 0px 25px;">
+                        <p style="font-size: 18px;">All Chicken Box</p>
+                        <p>Non veg</p>
+                        <p>A Box with your favorites! Get 1 pc Hot </p>
+                        <p>& Crispy, 2 Hot Wings & 1 Chicken </p>
+                        <p>Strip at a deal price</p>
+                        <button
+                            style="background-color: red;padding: 10px 50px;border-radius: 20px;margin-left: 60px;margin-top: 20px;">Add
+                            to cart</button>
+                    </div>
+
+                    <div id="box2">
+                        <img src="ig6.jpg" style="width:250px ;height:220px ;margin: 10px 0px 0px 25px;">
+                        <p style="font-size: 18px;">Classic Zinger Box</p>
+                        <p>Non veg</p>
+                        <p>A deal for Zinger lovers : Get 1 Classic</p>
+                        <p> Zinger, 2 Hot Wings, Med Fries, Pepsi</p>
+                        <p> PET 475ml </p>
+
+                        <button
+                            style="background-color: red;padding: 10px 50px;border-radius: 20px;margin-left: 60px;margin-top: 20px;">Add
+                            to cart</button>
+                    </div>
+
+                    <div id="box3">
+                        <img src="ig7.webp" style="width:250px ;height:220px ;margin: 10px 0px 0px 25px;">
+                        <p style="font-size: 18px;">Tandoori Zinger Box</p>
+                        <p>Non veg</p>
+                        <p>A deal for Tandoori lovers : Get 1 </p>
+                        <p> Tandoori Zinger, 2 Hot Wings, 1 Veg</p>
+                        <p> Patty & 1 Pepsi 475ml </p>
+
+                        <button
+                            style="background-color: red;padding: 10px 50px;border-radius: 20px;margin-left: 60px;margin-top: 20px;">Add
+                            to cart</button>
+                    </div>
+
+                </div>
+
+                <div id="box4" style="margin: 10px 0px 0px 190px;">
+                    <img src="ig8.webp" style="width:250px ;height:220px ;margin: 10px 0px 0px 25px;">
+                    <p style="font-size: 18px;">Popcorn Rice Box</p>
+                    <p>Non veg</p>
+                    <p>PC Rice Box- 1 Popcorn Chicken Rice</p>
+                    <p> Bowlz + , 2 HW + 1 Pepsi PET 475 ml</p>
+                    <button
+                        style="background-color: red;padding: 10px 50px;border-radius: 20px;margin-left: 60px;margin-top: 50px;">Add
+                        to cart</button>
+                </div><br><br>
+
+                <h2 style="margin-left: 190px;">VARIETY BUCKETS</h2>
+
+                <div id="variety1">
+
+                    <div id="var1">
+                        <img src="ig9.webp" style="width:250px ;height:220px ;margin: 10px 0px 0px 25px;">
+                        <p style="font-size: 18px;"> Ultimate Savings Bucket</p>
+                        <p>Non veg Serves 2-3</p>
+                        <p>Save 31% on 4pc Hot & Crispy, 6 </p>
+                        <p> Wings, 4 Strips, 2 Dips & Pepsi PET</p>
+                        <p>[serves 2-3 ]</p>
+                        <button
+                            style="background-color: red;padding: 10px 50px;border-radius: 20px;margin-left: 60px;margin-top: 20px;">Add
+                            to cart</button>
+                    </div>
+
+                    <div id="var2">
+                        <img src="ig10.webp" style="width:250px ;height:220px ;margin: 10px 0px 0px 25px;">
+                        <p style="font-size: 18px;">All in One Bucket</p>
+                        <p>Non veg</p>
+                        <p>1 Leg, 1 Hot & Crispy, 2 Wings, 2 Strips, </p>
+                        <p> 1 Zinger Fillet, 3 Dips [20gm each] & 1</p>
+                        <p> Pepsi 475 ml</p>
+                        <button
+                            style="background-color: red;padding: 10px 50px;border-radius: 20px;margin-left: 60px;margin-top: 20px;">Add
+                            to cart</button>
+                    </div>
+
+                    <div id="var3">
+                        <img src="ig11.webp" style="width:250px ;height:220px ;margin: 10px 0px 0px 25px;">
+                        <p style="font-size: 18px;">Bucket for Two</p>
+                        <p>Non veg Serves 2-3</p>
+                        <p>Flat Rs. 115 off on combo of 2pc Hot &</p>
+                        <p> Crispy, 2 pc Smoky Red Chicken &</p>
+                        <p> Large Popcorn</p>
+                        <button
+                            style="background-color: red;padding: 10px 50px;border-radius: 20px;margin-left: 60px;margin-top: 20px;">Add
+                            to cart</button>
+                    </div>
+
+                </div>
+
+                <div id="variety2">
+                    <div id="var4">
+                        <img src="ig12.webp" style="width:250px ;height:220px ;margin: 10px 0px 0px 25px;">
+                        <p style="font-size: 18px;"> Big 12</p>
+                        <p>Non veg</p>
+                        <p>6pc Hot & Crispy Chicken,6 Wings & 2 </p>
+                        <p> Dips(20gm each)</p>
+
+                        <button
+                            style="background-color: red;padding: 10px 50px;border-radius: 20px;margin-left: 60px;margin-top: 50px;">Add
+                            to cart</button>
+                    </div>
+
+                    <div id="var5">
+                        <img src="ig13.webp" style="width:250px ;height:220px ;margin: 10px 0px 0px 25px;">
+                        <p style="font-size: 18px;"> Mingles Bucket Meal</p>
+                        <p>Non veg Serves 2</p>
+                        <p>Save Rs. 71 on 4 Wings,2 Peri Strips, </p>
+                        <p>Reg Popcorn, Med Fries & 1 Pepsi </p>
+                        <p>475ml</p>
+
+                        <button
+                            style="background-color: red;padding: 10px 50px;border-radius: 20px;margin-left: 60px;margin-top: 20px;">Add
+                            to cart</button>
+                    </div>
+
+                    <div id="var6">
+                        <img src="ig14.jpg" style="width:250px ;height:220px ;margin: 10px 0px 0px 25px;">
+                        <p style="font-size: 18px;"> Big 8</p>
+                        <p>Non veg</p>
+                        <p>2pc Hot & Crispy, 2 Strips & 4pc </p>
+                        <p> Smoky Red chicken </p>
+                        <button
+                            style="background-color: red;padding: 10px 50px;border-radius: 20px;margin-left: 60px;margin-top: 50px;">Add
+                            to cart</button>
+                    </div>
+
+                </div><br><br>
+
+                <h2 style="margin-left: 190px;">VEG</h2>
+
+                <div id="vegmenu">
+
+                    <div id="vegmenu1">
+                        <div id="veg1">
+                            <img src="ig15.jpg" style="width:250px ;height:220px ;margin: 10px 0px 0px 25px;">
+                            <p style="font-size: 18px;">2 Chana Burgers</p>
+                            <p>veg</p>
+                            <p>Relish 2 Chana burgers </p>
+                            <button
+                                style="background-color: red;padding: 10px 50px;border-radius: 20px;margin-left: 60px;margin-top: 70px;">Add
+                                to cart</button>
+                        </div>
+
+                        <div id="veg2">
+                            <img src="ig16.jpg" style="width:250px ;height:220px ;margin: 10px 0px 0px 25px;">
+                            <p style="font-size: 18px;">2 Chana Burger & Fries combo</p>
+                            <p>veg</p>
+                            <p>2 Chana burgers , Med fries with 2dips </p>
+                            <button
+                                style="background-color: red;padding: 10px 50px;border-radius: 20px;margin-left: 60px;margin-top: 70px;">Add
+                                to cart</button>
+                        </div>
+
+                        <div id="veg3">
+                            <img src="ig17.jpg" style="width:250px ;height:220px ;margin: 10px 0px 0px 25px;">
+                            <p style="font-size: 18px;">2 Chana Burger & Fries Meal</p>
+                            <p>veg</p>
+                            <p>2 Chana burgers , Large fries with</p>
+                            <p> Pepsi PET </p>
+                            <button
+                                style="background-color: red;padding: 10px 50px;border-radius: 20px;margin-left: 60px;margin-top: 40px;">Add
+                                to cart</button>
+                        </div>
+                    </div>
+
+                    <div id="vegmenu2">
+                        <div id="veg4">
+                            <img src="ig18.jpg" style="width:250px ;height:220px ;margin: 10px 0px 0px 25px;">
+                            <p style="font-size: 18px;">Gold Edition – Veg Zinger</p>
+                            <p>veg</p>
+                            <p>Our signature Veg zinger dunked in </p>
+                            <p>cheese sauce to get your tastebuds </p>
+                            <p> tingling</p>
+                            <button
+                                style="background-color: red;padding: 10px 50px;border-radius: 20px;margin-left: 60px;margin-top: 20px;">Add
+                                to cart</button>
+                        </div>
+
+                        <div id="veg5">
+                            <img src="ig19.jpg" style="width:250px ;height:220px ;margin: 10px 0px 0px 25px;">
+                            <p style="font-size: 18px;">Indian Spicy Veg Roll</p>
+                            <p>veg</p>
+                            <p>Veg special spicy indian sauce and </p>
+                            <p> veggie roll</p>
+                            <button
+                                style="background-color: red;padding: 10px 50px;border-radius: 20px;margin-left: 60px;margin-top: 50px;">Add
+                                to cart</button>
+                        </div>
+
+                        <div id="veg6">
+                            <img src="ig20.webp" style="width:250px ;height:220px ;margin: 10px 0px 0px 25px;">
+                            <p style="font-size: 18px;">Indian Paneer Zinger Burger</p>
+                            <p>veg</p>
+                            <p>Relish the Indian paneer zinger </p>
+                            <button
+                                style="background-color: red;padding: 10px 50px;border-radius: 20px;margin-left: 60px;margin-top: 80px;">Add
+                                to cart</button>
+                        </div>
+                    </div>
+
+                    <div id="vegmenu3">
+                        <div id="veg7">
+                            <img src="ig21.webp" style="width:250px ;height:220px ;margin: 10px 0px 0px 25px;">
+                            <p style="font-size: 18px;"> Veg Zinger Burger</p>
+                            <p>veg</p>
+                            <p>The OG Veg Zinger- Burgered top </p>
+                            <p> perfection </p>
+                            <button
+                                style="background-color: red;padding: 10px 50px;border-radius: 20px;margin-left: 60px;margin-top: 50px;">Add
+                                to cart</button>
+                        </div>
+
+                        <div id="veg8">
+                            <img src="ig22.webp" style="width:250px ;height:220px ;margin: 10px 0px 0px 25px;">
+                            <p style="font-size: 18px;"> Veg Zinger Burger- with Cheese</p>
+                            <p>veg</p>
+                            <p>Signature veg burger with crispy </p>
+                            <p> patties, cheese slice, veggies & a</p>
+                            <p>tangy sauce</p>
+                            <button
+                                style="background-color: red;padding: 10px 50px;border-radius: 20px;margin-left: 60px;margin-top: 25px;">Add
+                                to cart</button>
+                        </div>
+
+
+                        <div id="veg9">
+                            <img src="ig23.webp" style="width:250px ;height:220px ;margin: 10px 0px 0px 25px;">
+                            <p style="font-size: 18px;"> Veg Roll Meal</p>
+                            <p>veg</p>
+                            <p>Deal meal of 2 Veg Rolls, Large Fries </p>
+                            <p>and a Pepsi PET 475ml</p>
+                            <button
+                                style="background-color: red;padding: 10px 50px;border-radius: 20px;margin-left: 60px;margin-top: 50px;">Add
+                                to cart</button>
+                        </div>
+
+                    </div>
+
+                    <div id="vegmenu3">
+                        <div id="veg10">
+                            <img src="ig24.jpg" style="width:250px ;height:220px ;margin: 10px 0px 0px 25px;">
+                            <p style="font-size: 18px;"> 2 Veg Longer Burger</p>
+                            <p>veg</p>
+                            <p>The really long burger with Veg Patty, </p>
+                            <p> Onion, Lettuce and two sauces</p>
+                            <button
+                                style="background-color: red;padding: 10px 50px;border-radius: 20px;margin-left: 60px;margin-top: 50px;">Add
+                                to cart</button>
+                        </div>
+
+                        <div id="veg11">
+                            <img src="ig25.jpg" style="width:250px ;height:220px ;margin: 10px 0px 0px 25px;">
+                            <p style="font-size: 18px;"> 2 Veg Krisper Burgers</p>
+                            <p>veg</p>
+                            <p>2 delicious veg value burgers - at a </p>
+                            <p>deal price</p>
+                            <button
+                                style="background-color: red;padding: 10px 50px;border-radius: 20px;margin-left: 60px;margin-top: 50px;">Add
+                                to cart</button>
+                        </div>
+
+                        <div id="veg12">
+                            <img src="ig26.webp" style="width:250px ;height:220px ;margin: 10px 0px 0px 25px;">
+                            <p style="font-size: 18px;"> 2 Veg Krispers Meal</p>
+                            <p>veg</p>
+                            <p>2 veg value burgers, crispy medium</p>
+                            <p> fries & 2 delicious dips (20 gm each) at </p>
+                            <p>a deal price</p>
+                            <button
+                                style="background-color: red;padding: 10px 50px;border-radius: 20px;margin-left: 60px;margin-top: 25px;">Add
+                                to cart</button>
+                        </div>
+
+
+
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+
+    </div> <br><br>
+
+    <footer>
+        <div id="foot" style=" height: 400px; background-color: black;">
+            <div id="foot1" style="margin-bottom: 100px;">
+                <img src="./imgfooter.webp" alt="" style="width: 60px; height: 60px;">
+            </div>
+
+            <div id="foot2">
+                <a href="#">Legal</a><br><br>
+                <a href="#">Terms and Conditions</a><br><br>
+                <a href="#">Privacy Policy</a><br><br>
+                <a href="#">Disclaimer</a><br><br>
+                <a href="#">Caution Notice</a>
+
+            </div>
+
+            <div id="foot3">
+                <a href="#">KFC India</a><br><br>
+                <a href="#">About KFC</a><br><br>
+                <a href="#">KFC Care</a> <br><br>
+                <a href="#">Careers</a><br><br>
+                <a href="#">Our Golden Pastbr</a><br><br>
+                <a href="#">Responsible Disclosure</a>
+
+            </div>
+
+            <div id="foot4">
+
+                <a href="#">KFC Food</a><br><br>
+                <a href="#">Menu</a><br><br>
+                <a href="#">Order Lookup</a><br><br>
+                <a href="#">Gift Card</a><br><br>
+                <a href="#">Nutrition & Allergen</a>
+
+            </div>
+
+            <div id="foot5">
+                <a href="#">Support</a><br><br>
+                <a href="#">Get Help</a><br> <br>
+                <a href="#">Contact Us</a><br><br>
+                <a href="#">KFC Feedback</a><br><br>
+                <a href="#">Privacy Policy</a>
+
+            </div>
+
+            <div id="foot6">
+                <a href="#" style="color: white; text-decoration: underline;"><i class="fa-solid fa-location-dot"
+                        style="color: red;"></i>Find A KFC</a><br>
+            </div>
+            <div id="foot7">
+                <img src="./google_play.webp" alt="" style="width: 141px; height: 48;"><br><br>
+                <img src="./apple.webp" alt="" style="width: 141px; height: 48;">
+            </div>
+
+
+        </div>
+
+        <div id="copy">
+            <div>
+                <p>Copyright © KFC Corporation 2025 All rights reserved build pwa-2504-0-9_53cdc423</p>
+            </div>
+
+            <div style="display: flex;">
+
+                <p><i class="fa-brands fa-instagram"></i></p>
+                <p><i class="fa-brands fa-facebook"></i></p>
+                <p><i class="fa-brands fa-twitter"></i></p>
+            </div>
+
+        </div>
+
+    </footer>
+
+
+
+
+
+
+
+
+</body>
+
+</html>
